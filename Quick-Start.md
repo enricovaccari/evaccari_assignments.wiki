@@ -14,6 +14,8 @@ or
 
 * git clone (...)
 
+wip...
+
 ## 3. Interface
 Below you can see a visual mockup of the application.
 
