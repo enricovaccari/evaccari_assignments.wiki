@@ -1,4 +1,4 @@
-## 1. packages (download)
+## 1. Packages (download)
 
 * Python 3
 Check if installed correctly: open console, type "python" and execute
@@ -14,12 +14,12 @@ or
 
 * git clone (...)
 
-## 3. interface
+## 3. Interface
 Below you can see a visual mockup of the application.
 
 ![1](https://user-images.githubusercontent.com/115320627/198890235-fd2d03d1-dcd4-4f3b-bbef-def7d62b3ce2.png)
 
-## 4. interface (details)
+## 4. Interface (Details)
 Here is the breakdown of each button and the different functionalities associated with them.
 
 ![2](https://user-images.githubusercontent.com/115320627/198890308-4b23790c-ab42-4dbf-a3f9-08cf7829ed7d.png)
