@@ -12,3 +12,5 @@
 > Works for Maya 2018+
 
 > Work in progress...
+
+# Why to use MTM
